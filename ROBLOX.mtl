@@ -1,0 +1,1650 @@
+newmtl Union177Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0901961 0.0901961 0.0901961 
+
+d 1
+
+Ns 0
+
+map_Ka Union177_diff.png
+map_Kd Union177_diff.png
+map_d Union177_diff.png
+
+newmtl Union163Mtl
+Material Color
+Ka 0.14198 0.133209 0.106156
+Kd 0.14198 0.133209 0.106156
+Ks 0.007795 0.00731341 0.00582818 
+
+d 1
+
+Ns 0
+
+map_Ka Part86_diff.png
+map_Kd Part86_diff.png
+map_d Part86_diff.png
+
+map_Bump Part86_nmap.png
+
+map_Ns Part86_spec.png
+
+newmtl Part404Mtl
+Material Color
+Ka 0.0780566 0.154152 0.0869013
+Kd 0.0780566 0.154152 0.0869013
+Ks 0.00336715 0.00664971 0.00374868 
+
+d 1
+
+Ns 0
+
+map_Ka Part404_diff.png
+map_Kd Part404_diff.png
+map_d Part404_diff.png
+
+map_Bump Part404_nmap.png
+
+map_Ns Part404_spec.png
+
+newmtl Union129Mtl
+Material Color
+Ka 0.579547 0.666117 0.781751
+Kd 0.579547 0.666117 0.781751
+Ks 0.113637 0.130611 0.153284 
+
+d 1
+
+Ns 255
+
+map_Bump Part171_nmap.png
+
+map_Ns Part171_spec.png
+
+newmtl Part334Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.00140295 0.00370843 0.00618655 
+
+d 1
+
+Ns 255
+
+map_Bump Part171_nmap.png
+
+map_Ns Part171_spec.png
+
+newmtl Union92Mtl
+Material Color
+Ka 0.353741 0.363604 0.420508
+Kd 0.353741 0.363604 0.420508
+Ks 0.140109 0.144016 0.166554 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Union90Mtl
+Material Color
+Ka 1 0 0
+Kd 1 0 0
+Ks 0.0901961 0 0 
+
+d 1
+
+Ns 0
+
+newmtl Union80Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000507025 0.000507025 0.000507025 
+
+d 1
+
+Ns 255
+
+map_Bump Part171_nmap.png
+
+map_Ns Part171_spec.png
+
+newmtl Fridge1Mtl
+Material Color
+Ka 0.464741 0.65237 0.781751
+Kd 0.464741 0.65237 0.781751
+Ks 0.309827 0.434913 0.521167 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Axe1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Axe1_diff.png
+map_Kd Axe1_diff.png
+map_d Axe1_diff.png
+
+newmtl Part220Mtl
+Material Color
+Ka 0.103634 0.108711 0.14198
+Kd 0.103634 0.108711 0.14198
+Ks 0.0203204 0.0213159 0.0278393 
+
+d 1
+
+Ns 255
+
+map_Bump Part171_nmap.png
+
+map_Ns Part171_spec.png
+
+newmtl Handle24Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.000448943 0.0011867 0.0019797 
+
+d 1
+
+Ns 0
+
+map_Ka Handle24_diff.png
+map_Kd Handle24_diff.png
+map_d Handle24_diff.png
+
+newmtl Union34Mtl
+Material Color
+Ka 0.579547 0.666117 0.781751
+Kd 0.579547 0.666117 0.781751
+Ks 0.229546 0.263835 0.309635 
+
+d 0.501961
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Union26Mtl
+Material Color
+Ka 0.523443 0.139022 0.121986
+Kd 0.523443 0.139022 0.121986
+Ks 0.348962 0.0926816 0.0813238 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Union24Mtl
+Material Color
+Ka 0.353741 0.363604 0.420508
+Kd 0.353741 0.363604 0.420508
+Ks 0.235827 0.242403 0.280339 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Part167Mtl
+Material Color
+Ka 0.101145 0.0697271 0.0511221
+Kd 0.101145 0.0697271 0.0511221
+Ks 0.00753631 0.00519535 0.00380909 
+
+d 1
+
+Ns 0
+
+map_Ka Part167_diff.png
+map_Kd Part167_diff.png
+map_d Part167_diff.png
+
+map_Bump Part167_nmap.png
+
+map_Ns Part167_spec.png
+
+newmtl Part150Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.627067 0.627067 0.627067 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Hatch1Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.00477002 0.0126087 0.0210343 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Mooring21Mtl
+Material Color
+Ka 0.0103978 0.0277553 0.0461488
+Kd 0.0103978 0.0277553 0.0461488
+Ks 0.00693187 0.0185035 0.0307659 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl FirstLevelOfWater1Mtl
+Material Color
+Ka 0.0824142 0.20471 0.43134
+Kd 0.0824142 0.20471 0.43134
+Ks 0.0824142 0.20471 0.43134 
+
+d 0.470588
+
+Ns 0
+
+map_Ka SecondLevelOfWater1_diff.png
+map_Kd SecondLevelOfWater1_diff.png
+map_d SecondLevelOfWater1_diff.png
+
+map_Bump SecondLevelOfWater1_nmap.png
+
+map_Ns SecondLevelOfWater1_spec.png
+
+newmtl Rk0Grip1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Rk0Grip1_diff.png
+map_Kd Rk0Grip1_diff.png
+map_d Rk0Grip1_diff.png
+
+map_Bump Rk0Grip1_nmap.png
+
+map_Ns Rk0Grip1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Union19Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00172388 0.00172388 0.00172388 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Part86Mtl
+Material Color
+Ka 0.20471 0.106156 0.0581872
+Kd 0.20471 0.106156 0.0581872
+Ks 0.011239 0.00582818 0.00319459 
+
+d 1
+
+Ns 0
+
+map_Ka Part86_diff.png
+map_Kd Part86_diff.png
+map_d Part86_diff.png
+
+map_Bump Part86_nmap.png
+
+map_Ns Part86_spec.png
+
+newmtl RustedMetalShelf1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 40
+
+map_Ka RustedMetalShelf1_diff.png
+map_Kd RustedMetalShelf1_diff.png
+map_d RustedMetalShelf1_diff.png
+
+rbx_doublesided 1
+
+newmtl Part200Mtl
+Material Color
+Ka 0.598942 0.605484 0.645555
+Kd 0.598942 0.605484 0.645555
+Ks 0.237228 0.239819 0.255691 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl WaterBlock1Mtl
+Material Color
+Ka 0.00143313 0.14198 0.420508
+Kd 0.00143313 0.14198 0.420508
+Ks 0.000207945 0.0206011 0.0610149 
+
+d 0.501961
+
+Ns 0
+
+map_Ka InvisibleWall1_diff.png
+map_Kd InvisibleWall1_diff.png
+map_d InvisibleWall1_diff.png
+
+map_Bump InvisibleWall1_nmap.png
+
+map_Ns InvisibleWall1_spec.png
+
+newmtl StockAdjust1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka StockAdjust1_diff.png
+map_Kd StockAdjust1_diff.png
+map_d StockAdjust1_diff.png
+
+map_Bump StockAdjust1_nmap.png
+
+map_Ns StockAdjust1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Underbody1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0117213 0.0115636 0.01204 
+
+d 1
+
+Ns 0
+
+map_Ka Underbody1_diff.png
+map_Kd Underbody1_diff.png
+map_d Underbody1_diff.png
+
+newmtl Spawnlocation2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Spawnlocation2_diff.png
+map_Kd Spawnlocation2_diff.png
+map_d Spawnlocation2_diff.png
+
+newmtl Handle25Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Crew1_diff.png
+map_Kd Crew1_diff.png
+map_d Crew1_diff.png
+
+newmtl Caliper1Mtl
+Material Color
+Ka 0.315763 0 0
+Kd 0.315763 0 0
+Ks 0.0198126 0 0 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Handle23Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Handle23_diff.png
+map_Kd Handle23_diff.png
+map_d Handle23_diff.png
+
+newmtl Mounting1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Mounting1_diff.png
+map_Kd Mounting1_diff.png
+map_d Mounting1_diff.png
+
+map_Bump Mounting1_nmap.png
+
+map_Ns Mounting1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Union21Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.00283396 0.00749103 0.0124968 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Part23Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0102561 0.0101182 0.010535 
+
+d 1
+
+Ns 0
+
+map_Ka Part23_diff.png
+map_Kd Part23_diff.png
+map_d Part23_diff.png
+
+map_Bump Part23_nmap.png
+
+map_Ns Part23_spec.png
+
+newmtl Police1Mtl
+Material Color
+Ka 1 0.612066 0.325037
+Kd 1 0.612066 0.325037
+Ks 0.0627451 0.0384041 0.0203945 
+
+d 1
+
+Ns 0
+
+map_Ka Police1_diff.png
+map_Kd Police1_diff.png
+map_d Police1_diff.png
+
+newmtl Handle19Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Soldier1_diff.png
+map_Kd Soldier1_diff.png
+map_d Soldier1_diff.png
+
+newmtl Soldier1Mtl
+Material Color
+Ka 1 0.612066 0.325037
+Kd 1 0.612066 0.325037
+Ks 0.0627451 0.0384041 0.0203945 
+
+d 1
+
+Ns 0
+
+map_Ka Soldier1_diff.png
+map_Kd Soldier1_diff.png
+map_d Soldier1_diff.png
+
+newmtl Cf1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.147981 0.145991 0.152005 
+
+d 1
+
+Ns 0
+
+map_Ka Cf1_diff.png
+map_Kd Cf1_diff.png
+map_d Cf1_diff.png
+
+newmtl Glass7Mtl
+Material Color
+Ka 0.579547 0.666117 0.781751
+Kd 0.579547 0.666117 0.781751
+Ks 0.229546 0.263835 0.309635 
+
+d 0.603922
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Textured1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0117213 0.0115636 0.01204 
+
+d 1
+
+Ns 0
+
+map_Ka Textured1_diff.png
+map_Kd Textured1_diff.png
+map_d Textured1_diff.png
+
+newmtl Part163Mtl
+Material Color
+Ka 0.103634 0.108711 0.14198
+Kd 0.103634 0.108711 0.14198
+Ks 0.0410472 0.0430581 0.0562353 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Glass3Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.940601 0.940601 0.940601 
+
+d 0.301961
+
+Ns 0
+
+map_Ka SecondLevelOfWater1_diff.png
+map_Kd SecondLevelOfWater1_diff.png
+map_d SecondLevelOfWater1_diff.png
+
+map_Bump SecondLevelOfWater1_nmap.png
+
+map_Ns SecondLevelOfWater1_spec.png
+
+newmtl Union39Mtl
+Material Color
+Ka 0.311181 0.0891935 0.0891935
+Kd 0.311181 0.0891935 0.0891935
+Ks 0.207454 0.0594623 0.0594623 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Part161Mtl
+Material Color
+Ka 0.598942 0.605484 0.645555
+Kd 0.598942 0.605484 0.645555
+Ks 0.399295 0.403656 0.43037 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Chrome3Mtl
+Material Color
+Ka 0.867136 0.487765 0.0356144
+Kd 0.867136 0.487765 0.0356144
+Ks 0.343454 0.193193 0.0141061 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Daytime1Mtl
+Material Color
+Ka 0.618686 1 1
+Kd 0.618686 1 1
+Ks 0.245048 0.396078 0.396078 
+
+d 0.701961
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Crew1Mtl
+Material Color
+Ka 0.827726 0.487765 0.293216
+Kd 0.827726 0.487765 0.293216
+Ks 0.0519357 0.0306049 0.0183979 
+
+d 1
+
+Ns 0
+
+map_Ka Crew1_diff.png
+map_Kd Crew1_diff.png
+map_d Crew1_diff.png
+
+newmtl Badges1Mtl
+Material Color
+Ka 0.804559 0.804559 0.84337
+Kd 0.804559 0.804559 0.84337
+Ks 0.0252411 0.0252411 0.0264587 
+
+d 1
+
+Ns 0
+
+map_Ka BadgeL1_diff.png
+map_Kd BadgeL1_diff.png
+map_d BadgeL1_diff.png
+
+newmtl FLL1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.373615 0.368591 0.383775 
+
+d 1
+
+Ns 0
+
+map_Ka SecondLevelOfWater1_diff.png
+map_Kd SecondLevelOfWater1_diff.png
+map_d SecondLevelOfWater1_diff.png
+
+map_Bump SecondLevelOfWater1_nmap.png
+
+map_Ns SecondLevelOfWater1_spec.png
+
+newmtl Chrome1Mtl
+Material Color
+Ka 0.618686 0.618686 0.618686
+Kd 0.618686 0.618686 0.618686
+Ks 0.245048 0.245048 0.245048 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl InteriorAL1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0117213 0.0115636 0.01204 
+
+d 1
+
+Ns 0
+
+map_Ka InteriorAL1_diff.png
+map_Kd InteriorAL1_diff.png
+map_d InteriorAL1_diff.png
+
+newmtl Part296Mtl
+Material Color
+Ka 0.804559 0.804559 0.84337
+Kd 0.804559 0.804559 0.84337
+Ks 0.536373 0.536373 0.562247 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Glass1Mtl
+Material Color
+Ka 0.315763 0 0
+Kd 0.315763 0 0
+Ks 0.315763 0 0 
+
+d 0.603922
+
+Ns 0
+
+map_Ka SecondLevelOfWater1_diff.png
+map_Kd SecondLevelOfWater1_diff.png
+map_d SecondLevelOfWater1_diff.png
+
+map_Bump SecondLevelOfWater1_nmap.png
+
+map_Ns SecondLevelOfWater1_spec.png
+
+newmtl Cf2Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0117213 0.0115636 0.01204 
+
+d 1
+
+Ns 0
+
+map_Ka Cf1_diff.png
+map_Kd Cf1_diff.png
+map_d Cf1_diff.png
+
+newmtl Union68Mtl
+Material Color
+Ka 0.579547 0.666117 0.781751
+Kd 0.579547 0.666117 0.781751
+Ks 0.229546 0.263835 0.309635 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Handle5Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Handle5_diff.png
+map_Kd Handle5_diff.png
+map_d Handle5_diff.png
+
+newmtl Black1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0117213 0.0115636 0.01204 
+
+d 1
+
+Ns 0
+
+newmtl WindowsL1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00102419 0.00102419 0.00102419 
+
+d 0.2
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Part297Mtl
+Material Color
+Ka 0.982826 0.827726 0.271577
+Kd 0.982826 0.827726 0.271577
+Ks 0.655218 0.551817 0.181052 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl KoenigseggBadge1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0117213 0.0115636 0.01204 
+
+d 1
+
+Ns 0
+
+map_Ka KoenigseggBadge1_diff.png
+map_Kd KoenigseggBadge1_diff.png
+map_d KoenigseggBadge1_diff.png
+
+newmtl Paint21Mtl
+Material Color
+Ka 0.867136 0.487765 0.0356144
+Kd 0.867136 0.487765 0.0356144
+Ks 0.0782122 0.0439945 0.00321228 
+
+d 1
+
+Ns 0
+
+newmtl Meshesrope1Mtl
+Material Color
+Ka 0.116576 0.0802193 0.0619075
+Kd 0.116576 0.0802193 0.0619075
+Ks 0.00868604 0.00597712 0.00461271 
+
+d 1
+
+Ns 0
+
+map_Ka Part167_diff.png
+map_Kd Part167_diff.png
+map_d Part167_diff.png
+
+map_Bump Part167_nmap.png
+
+map_Ns Part167_spec.png
+
+newmtl WaterBlock2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.145098 0.145098 0.145098 
+
+d 0.501961
+
+Ns 0
+
+map_Ka WaterBlock2_diff.png
+map_Kd WaterBlock2_diff.png
+map_d WaterBlock2_diff.png
+
+newmtl Tire1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000172388 0.000172388 0.000172388 
+
+d 1
+
+Ns 0
+
+map_Ka Tire1_diff.png
+map_Kd Tire1_diff.png
+map_d Tire1_diff.png
+
+newmtl Trigger1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Trigger1_diff.png
+map_Kd Trigger1_diff.png
+map_d Trigger1_diff.png
+
+map_Bump Trigger1_nmap.png
+
+map_Ns Trigger1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Part210Mtl
+Material Color
+Ka 0.353741 0.363604 0.420508
+Kd 0.353741 0.363604 0.420508
+Ks 0.069361 0.0712949 0.0824525 
+
+d 1
+
+Ns 255
+
+map_Bump Part171_nmap.png
+
+map_Ns Part171_spec.png
+
+newmtl Dosc1Mtl
+Material Color
+Ka 0.353741 0.363604 0.420508
+Kd 0.353741 0.363604 0.420508
+Ks 0.0235827 0.0242403 0.0280339 
+
+d 1
+
+Ns 0
+
+map_Ka Dosc1_diff.png
+map_Kd Dosc1_diff.png
+map_d Dosc1_diff.png
+
+newmtl SecondLevelOfWater2Mtl
+Material Color
+Ka 5.07705e-06 0.0103978 0.119264
+Kd 5.07705e-06 0.0103978 0.119264
+Ks 5.07705e-06 0.0103978 0.119264 
+
+d 0.392157
+
+Ns 0
+
+map_Ka SecondLevelOfWater2_diff.png
+map_Kd SecondLevelOfWater2_diff.png
+map_d SecondLevelOfWater2_diff.png
+
+newmtl Paint1Mtl
+Material Color
+Ka 0.804559 0.804559 0.84337
+Kd 0.804559 0.804559 0.84337
+Ks 0.318669 0.318669 0.334041 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Glass2Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.940601 0.940601 0.940601 
+
+d 0.2
+
+Ns 0
+
+map_Ka SecondLevelOfWater1_diff.png
+map_Kd SecondLevelOfWater1_diff.png
+map_d SecondLevelOfWater1_diff.png
+
+map_Bump SecondLevelOfWater1_nmap.png
+
+map_Ns SecondLevelOfWater1_spec.png
+
+newmtl Rim1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000162248 0.000162248 0.000162248 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Handguard1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Handguard1_diff.png
+map_Kd Handguard1_diff.png
+map_d Handguard1_diff.png
+
+map_Bump Handguard1_nmap.png
+
+map_Ns Handguard1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Magazine1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Magazine1_diff.png
+map_Kd Magazine1_diff.png
+map_d Magazine1_diff.png
+
+map_Bump Magazine1_nmap.png
+
+map_Ns Magazine1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Handle6Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Handle6_diff.png
+map_Kd Handle6_diff.png
+map_d Handle6_diff.png
+
+newmtl Pk112ReflexSight1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Pk112ReflexSight1_diff.png
+map_Kd Pk112ReflexSight1_diff.png
+map_d Pk112ReflexSight1_diff.png
+
+map_Bump Pk112ReflexSight1_nmap.png
+
+map_Ns Pk112ReflexSight1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Union9Mtl
+Material Color
+Ka 0.560499 0.0169881 0.00775103
+Kd 0.560499 0.0169881 0.00775103
+Ks 0.373666 0.0113254 0.00516735 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Main1Mtl
+Material Color
+Ka 0.103634 0.108711 0.14198
+Kd 0.103634 0.108711 0.14198
+Ks 0.0690894 0.0724741 0.0946535 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Handle4Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Handle4_diff.png
+map_Kd Handle4_diff.png
+map_d Handle4_diff.png
+
+newmtl RearSightBase1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka RearSightBase1_diff.png
+map_Kd RearSightBase1_diff.png
+map_d RearSightBase1_diff.png
+
+map_Bump RearSightBase1_nmap.png
+
+map_Ns RearSightBase1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Handle1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka 1_diff.png
+map_Kd 1_diff.png
+map_d 1_diff.png
+
+newmtl Part2Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl RLR1Mtl
+Material Color
+Ka 0.618686 0.618686 0.618686
+Kd 0.618686 0.618686 0.618686
+Ks 0.618686 0.618686 0.618686 
+
+d 1
+
+Ns 0
+
+map_Ka SecondLevelOfWater1_diff.png
+map_Kd SecondLevelOfWater1_diff.png
+map_d SecondLevelOfWater1_diff.png
+
+map_Bump SecondLevelOfWater1_nmap.png
+
+map_Ns SecondLevelOfWater1_spec.png
+
+newmtl InvisibleWall1Mtl
+Material Color
+Ka 0.579547 0.666117 0.781751
+Kd 0.579547 0.666117 0.781751
+Ks 0.0840911 0.0966523 0.11343 
+
+d 0.301961
+
+Ns 0
+
+map_Ka InvisibleWall1_diff.png
+map_Kd InvisibleWall1_diff.png
+map_d InvisibleWall1_diff.png
+
+map_Bump InvisibleWall1_nmap.png
+
+map_Ns InvisibleWall1_spec.png
+
+newmtl Pbs1suppressor1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00102419 0.00102419 0.00102419 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Grille1Mtl
+Material Color
+Ka 0.867136 0.487765 0.0356144
+Kd 0.867136 0.487765 0.0356144
+Ks 0.867136 0.487765 0.0356144 
+
+d 1
+
+Ns 0
+
+newmtl Baseplate2Mtl
+Material Color
+Ka 0 0 0
+Kd 0 0 0
+Ks 0 0 0 
+
+d 0.2
+
+Ns 0
+
+map_Ka Baseplate2_diff.png
+map_Kd Baseplate2_diff.png
+map_d Baseplate2_diff.png
+
+newmtl Handle20Mtl
+Material Color
+Ka 0.0677246 0.315763 0.0677246
+Kd 0.0677246 0.315763 0.0677246
+Ks 0.00424939 0.0198126 0.00424939 
+
+d 1
+
+Ns 0
+
+map_Ka Soldier1_diff.png
+map_Kd Soldier1_diff.png
+map_d Soldier1_diff.png
+
+newmtl Part171Mtl
+Material Color
+Ka 0.804559 0.804559 0.84337
+Kd 0.804559 0.804559 0.84337
+Ks 0.157757 0.157757 0.165367 
+
+d 1
+
+Ns 255
+
+map_Bump Part171_nmap.png
+
+map_Ns Part171_spec.png
+
+newmtl Knife1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000162248 0.000162248 0.000162248 
+
+d 1
+
+Ns 0
+
+map_Ka Knife1_diff.png
+map_Kd Knife1_diff.png
+map_d Knife1_diff.png
+
+newmtl 3Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.0590181 0.0590181 0.0590181 
+
+d 1
+
+Ns 0
+
+map_Ka 1_diff.png
+map_Kd 1_diff.png
+map_d 1_diff.png
+
+newmtl RLL1Mtl
+Material Color
+Ka 1 0 0
+Kd 1 0 0
+Ks 1 0 0 
+
+d 1
+
+Ns 0
+
+map_Ka SecondLevelOfWater1_diff.png
+map_Kd SecondLevelOfWater1_diff.png
+map_d SecondLevelOfWater1_diff.png
+
+map_Bump SecondLevelOfWater1_nmap.png
+
+map_Ns SecondLevelOfWater1_spec.png
+
+newmtl Baseplate1Mtl
+Material Color
+Ka 0.103634 0.103634 0.103634
+Kd 0.103634 0.103634 0.103634
+Ks 0.00650253 0.00650253 0.00650253 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl BadgeL1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0117213 0.0115636 0.01204 
+
+d 0.992157
+
+Ns 0
+
+map_Ka BadgeL1_diff.png
+map_Kd BadgeL1_diff.png
+map_d BadgeL1_diff.png
+
+newmtl Part263Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.396078 0.396078 0.396078 
+
+d 1
+
+Ns 0
+
+map_Ka Part263_diff.png
+map_Kd Part263_diff.png
+map_d Part263_diff.png
+
+newmtl Grenade1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Grenade1_diff.png
+map_Kd Grenade1_diff.png
+map_d Grenade1_diff.png
+
+newmtl Part6Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.249077 0.245727 0.25585 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl Black3Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+newmtl 1Mtl
+Material Color
+Ka 0.867136 0.487765 0.0356144
+Kd 0.867136 0.487765 0.0356144
+Ks 0.0544085 0.0306049 0.00223463 
+
+d 1
+
+Ns 0
+
+map_Ka 1_diff.png
+map_Kd 1_diff.png
+map_d 1_diff.png
+
+newmtl Part1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000162248 0.000162248 0.000162248 
+
+d 1
+
+Ns 40
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Drls1Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.372552 0.372552 0.372552 
+
+d 1
+
+Ns 0
+
+map_Ka Part2_diff.png
+map_Kd Part2_diff.png
+map_d Part2_diff.png
+
+map_Bump Part2_nmap.png
+
+newmtl Union14Mtl
+Material Color
+Ka 0.766744 0.334458 0.0477758
+Kd 0.766744 0.334458 0.0477758
+Ks 0.511162 0.222972 0.0318505 
+
+d 1
+
+Ns 255
+
+map_Ka Part6_diff.png
+map_Kd Part6_diff.png
+map_d Part6_diff.png
+
+map_Bump Part6_nmap.png
+
+map_Ns Part6_spec.png
+
+newmtl SecondLevelOfWater1Mtl
+Material Color
+Ka 0.0289912 0.0962661 0.227137
+Kd 0.0289912 0.0962661 0.227137
+Ks 0.0289912 0.0962661 0.227137 
+
+d 1
+
+Ns 0
+
+map_Ka SecondLevelOfWater1_diff.png
+map_Kd SecondLevelOfWater1_diff.png
+map_d SecondLevelOfWater1_diff.png
+
+map_Bump SecondLevelOfWater1_nmap.png
+
+map_Ns SecondLevelOfWater1_spec.png
+
+newmtl 5Mtl
+Material Color
+Ka 0.151058 0.0962661 0.0677246
+Kd 0.151058 0.0962661 0.0677246
+Ks 0.00947815 0.00604023 0.00424939 
+
+d 1
+
+Ns 0
+
+map_Ka 1_diff.png
+map_Kd 1_diff.png
+map_d 1_diff.png
+
